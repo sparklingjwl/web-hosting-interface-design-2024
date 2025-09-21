@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-size: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        } 
+        h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: white;
+        }
+    </style>
+    <!-- Kelly Burden #301495959 -->
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/earthlogo1.png" alt="Earth" class="logo-image">
+            <h1>Web Hosting Canada</h1>
+        </div>
+    </header>
+    <h2>Create an Account</h2>
+    <a href="home.html" class="nav-link">Home</a>
+    <form action="/submit_registration" method="post">
+        <fieldset>
+            <legend>Personal Information</legend>
+            <input type="text" id="firstname" name="firstname" placeholder="First Name" required>
+            <input type="text" id="lastname" name="lastname" placeholder="Last Name" required>
+            <input type="email" id="email" name="email" placeholder="example@example.com" required>
+            <input type="tel" id="phone" name="phone" placeholder="123-456-7890" required>
+        </fieldset>
+        <fieldset>
+            <legend>Billing Address</legend>
+            <input type="text" id="companyname" name="companyname" placeholder="Company Name (Optional)">
+            <input type="text" id="streetaddress" name="streetaddress" placeholder="Street Address" required>
+            <input type="text" id="streetaddress2" name="streetaddress2" placeholder="Street Address 2 (Optional)">
+            <input type="text" id="city" name="city" placeholder="City" required>
+            <select id="province" name="province" required>
+                <option value="" disabled selected>Province</option>
+                <option value="AB">Alberta</option>
+                <option value="BC">British Columbia</option>
+                <option value="MB">Manitoba</option>
+                <option value="NB">New Brunswick</option>
+                <option value="NL">Newfoundland and Labrador</option>
+                <option value="NS">Nova Scotia</option>
+                <option value="ON">Ontario</option>
+                <option value="PE">Prince Edward Island</option>
+                <option value="QC">Quebec</option>
+                <option value="SK">Saskatchewan</option>
+                <option value="NT">Northwest Territories</option>
+                <option value="NU">Nunavut</option>
+                <option value="YT">Yukon</option>
+            </select>
+            <input type="text" id="postalcode" name="postalcode" placeholder="Postal Code" required>
+            <input type="text" id="country" name="country" placeholder="Country" required>
+            <input type="text" id="taxid" name="taxid" placeholder="Tax ID (Optional)">
+        </fieldset>
+        <fieldset>
+            <legend>Account Security</legend>
+            <input type="password" id="password" name="password" placeholder="Password" required>
+            <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm Password" required>
+        </fieldset>
+        <input type="submit" value="Register">        
+        <p class="client-login">Already a client? <a href="login.html">Log in</a></p>
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
